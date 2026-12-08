@@ -1,3 +1,51 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Rave Web Studios</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FAF8FC;color:#1A1523;font:18px/1.5 system-ui,sans-serif}h1{color:#3B1264;margin:0}</style></head>
-<body><main><h1>Rave Web Studios</h1><p>Websites for Lagos businesses. New site coming soon.</p></main></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rave Web Studios · Websites for Lagos businesses</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;700;900&family=Chivo+Mono:wght@500&display=swap" rel="stylesheet"><style>
+:root{--primary:#3B1264;--mid:#5B2A8E;--accent:#9B7BC8;--fill:#F4EEF9;--row:#F5F2F9;--hair:#DDD4E8;--ink:#1A1523;--muted:#6B6377;--page:#FFFFFF;--off:#FAF8FC}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 Chivo,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+img{max-width:100%;display:block}a{color:var(--mid)}
+.w{max-width:1080px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+.top{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--hair);backdrop-filter:saturate(1.2) blur(6px)}
+.top .w{display:flex;align-items:center;gap:12px;padding-block:10px}
+.logo{font:900 18px Chivo,sans-serif;letter-spacing:.06em;color:var(--primary);text-decoration:none;position:relative;padding:4px 8px;border:2px solid var(--mid)}
+.top .btn{margin-left:auto;padding:10px 14px;font-size:15px}
+.lab{font:500 12px 'Chivo Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+h1{font:900 clamp(34px,6.4vw,58px)/1.04 Chivo,sans-serif;color:var(--primary);margin:10px 0 14px;letter-spacing:-.01em;text-wrap:balance}
+h2{font:900 clamp(26px,4vw,36px)/1.1 Chivo,sans-serif;color:var(--primary);margin:0 0 18px;text-wrap:balance}
+.sub{font-size:19px;max-width:34ch;margin:0 0 22px}
+.btn{display:inline-block;background:var(--mid);color:#fff;font:700 17px Chivo,sans-serif;padding:15px 20px;text-decoration:none;border:2px solid var(--mid)}
+.btn.alt{background:transparent;color:var(--mid)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:40px 56px}
+.hero figure{margin:0;position:relative}
+.cm{position:absolute;width:24px;height:24px;border:0 solid var(--accent)}.cm.tl{left:-10px;top:-10px;border-left-width:3px;border-top-width:3px}.cm.br{right:-10px;bottom:-10px;border-right-width:3px;border-bottom-width:3px}
+.phone{width:min(300px,78vw);margin:0 auto;border:7px solid var(--ink);border-radius:34px;overflow:hidden;background:#000}
+.photo{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+figcaption,.note{font-size:13px;color:var(--muted);margin-top:10px}
+section{padding-block:52px;border-top:1px solid var(--hair)}
+.band{background:var(--off)}
+.qs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.qs li{background:var(--fill);border-left:4px solid var(--mid);padding:14px 16px;font-weight:700}
+.shows{list-style:none;padding:0;margin:0;counter-reset:s}
+.shows li{counter-increment:s;padding:14px 0 14px 56px;position:relative;border-bottom:1px solid var(--hair)}
+.shows li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:12px;font:500 15px 'Chivo Mono',monospace;color:var(--mid)}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal>*{flex:0 0 auto;scroll-snap-align:start}
+.gal .phone{width:220px;border-width:6px;border-radius:28px}
+.gal img.photo{width:min(420px,80vw);height:auto}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:t;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:t;border-top:3px solid var(--mid);padding-top:12px}
+.steps li:before{content:"0" counter(t);display:block;font:500 13px 'Chivo Mono',monospace;color:var(--mid);margin-bottom:6px}
+.steps b{display:block;font-size:19px;color:var(--primary);margin-bottom:4px}
+.final{background:var(--primary);color:#fff;text-align:left}
+.final h2{color:#fff}.final .btn{background:#fff;color:var(--primary);border-color:#fff}.final .btn.alt{background:transparent;color:#fff}
+.final p{max-width:46ch}
+footer{padding-block:28px;font-size:14px;color:var(--muted)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:28px;padding-block:24px 40px}.sub{max-width:none}}
+
+.cards{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.cards a{display:block;padding:20px;border:1px solid var(--hair);border-top:4px solid var(--mid);text-decoration:none;color:var(--ink);height:100%}
+.cards b{display:block;color:var(--primary);font-size:20px;margin-bottom:6px}</style></head><body>
+<header class="top"><div class="w"><a class="logo" href="./">RAVE</a><span class="lab">Web Studios</span><a class="btn" href="https://wa.me/2349095084815?text=Hi%20Rave%20Web%20Studios%2C%20I%27d%20like%20to%20book%20a%20call%20about%20a%20website%20for%20my%20small%20business.">Book a call</a></div></header>
+<main><div class="w" style="padding-block:40px"><span class="lab">Websites for Lagos businesses</span><h1>A website that answers your customers before they ask.</h1>
+<p class="sub">Pick your business:</p><ul class="cards"><li><a href="event-centres/"><b>Event centres</b><span>Can a bride see your hall&#x27;s price at 9 pm?</span></a></li><li><a href="short-lets/"><b>Short-lets</b><span>Let guests check dates and prices before they message.</span></a></li><li><a href="clinics/"><b>Clinics</b><span>Help new patients trust your clinic before they call.</span></a></li><li><a href="real-estate/"><b>Real estate</b><span>Answer buyers&#x27; questions before they call another agent.</span></a></li><li><a href="interiors/"><b>Interior design and fit-out</b><span>Let clients see your finished rooms before the first site visit.</span></a></li><li><a href="schools/"><b>Schools</b><span>Answer parents&#x27; questions before they visit your school.</span></a></li></ul></div></main>
+<footer><div class="w">Rave Web Studios · Lagos · WhatsApp 0909 508 4815</div></footer></body></html>
