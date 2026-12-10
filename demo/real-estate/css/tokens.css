@@ -5,17 +5,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap');
 :root{
   /* colour: roles */
-  --c-page:#F3EFE8;      /* warm paper ground (Modern House #F5F1ED, Ellington #F2F1ED) */
+  --c-page:#FFFFFF;      /* crisp white ground (recoloured 2026-12-10, no cream) */
   --c-paper:#FFFFFF;     /* forms, table rows */
-  --c-stone:#E6E0D5;     /* alternate band, image wells (Inigo #DFDBDC, Ellington #E7E7E5) */
+  --c-stone:#EEF2F4;     /* alternate band, image wells: cool off-white */
   --c-slate:#34444B;     /* brand: hero panel, info bar, primary buttons, final band (Inigo slate #4C5B61, deepened for AA) */
   --c-slate-2:#4C5D64;   /* hover, links */
   --c-on-slate:#D7DEE0;  /* secondary text on slate */
   --c-ink:#1D2124;       /* body text */
   --c-muted:#5B6267;     /* captions, secondary */
-  --c-line:#CFC8BB;      /* hairlines: the ledger rules */
+  --c-line:#C9D1D5;      /* hairlines: the ledger rules (cool grey) */
+  --c-line-strong:#7A868C; /* form-field borders (3:1 UI) */
   --c-sand:#D9B77E;      /* ONE accent, used as a block (CALA's yellow block, Ellington bronze; matches the Greywood Reel) */
-  --c-sand-soft:#EFE2C8; /* payment-plan band ground */
+  --c-sand-soft:#DDE5E9; /* payment-plan band ground: pale cool slate tint */
   --c-deep:#1A2023;      /* footer (Ellington dark footer) */
   --c-deep-muted:#A9B1B4;/* text on deep */
   --c-line-dark:rgba(215,222,224,.28); /* hairlines on slate and deep */

@@ -1,27 +1,27 @@
-/* Master design system: Lagos private school (Rave demo, 2026-12-10).
+/* Master design system: Lagos private school, recoloured bright white + maroon + gold 2026-12-10 (Rave demo, 2026-12-10).
    Distilled from 5 references (Bedales, Sidcot, Lakeside, Bryanston, Branksome Hall); see ../05-design-system.md.
    Every colour, size, space, radius and shadow used on the site must come from here (QA checks it). */
 @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&family=Figtree:wght@400;600;700&display=swap');
 :root{
   /* colour: roles, not names */
-  --c-page:#FBF6EC;        /* warm paper ground (Bedales #F8F2E8; Brightfield paper) */
-  --c-paper:#FFFDF8;       /* cards, form */
-  --c-sand:#F3E7D2;        /* alternating band (Bedales #F4E9D7) */
+  --c-page:#FFFFFF;        /* bright white ground (recolour 2026-12-10: no two Rave demos share a background family) */
+  --c-paper:#FFFFFF;       /* cards, form (hairline border on white) */
+  --c-tint:#F9EEF0;        /* alternating band: very pale maroon tint, not cream */
   --c-brand:#6E1F2B;       /* school maroon: buttons, panels, links (Lakeside #820024; Brightfield brand) */
   --c-brand-2:#8C2B3A;     /* hover */
   --c-brand-deep:#4E1520;  /* top bar (Lakeside utility bar #5B0019) */
-  --c-on-brand:#FBF1E0;    /* text on maroon */
+  --c-on-brand:#FFFFFF;    /* text on maroon */
   --c-gold:#F0C75E;        /* ONE accent: notice strip, button on maroon, date tab (Bedales #E1B660, Sidcot #FEB52F, Lakeside gold) */
-  --c-night:#1E2A35;       /* deep ink band for the bus routes (Bryanston #181C29, Sidcot #063B54) */
-  --c-on-dark:#F6EBD9;     /* text on night */
-  --c-on-dark-2:#C9BFAE;   /* muted text on night */
-  --c-ink:#2A211E;         /* warm near-black text (Bedales #242323) */
-  --c-muted:#675A52;       /* captions, secondary text */
-  --c-line:#E4D7C3;        /* hairlines */
-  --c-line-strong:#9A8A7A; /* form field borders (3:1 UI contrast) */
+  --c-night:#3A1019;       /* deep maroon band for the bus routes (same family as the top bar) */
+  --c-on-dark:#FFFFFF;     /* text on night */
+  --c-on-dark-2:#E6D0D4;   /* muted text on night */
+  --c-ink:#1A1315;         /* near-black text */
+  --c-muted:#5F5256;       /* captions, secondary text */
+  --c-line:#E8DADD;        /* hairlines */
+  --c-line-strong:#8A7479; /* form field borders (3:1 UI contrast) */
   --c-ok:#2F5B3A;          /* "Spaces open" tag text (Branksome evergreen, darkened) */
   --c-ok-soft:#E3EDDC;     /* "Spaces open" tag ground */
-  --c-scrim:rgba(30,42,53,.78);
+  --c-scrim:rgba(40,10,18,.8);
   /* type */
   --f-display:'Source Serif 4',Georgia,'Times New Roman',serif; /* sturdy semibold serif (Bitter 600, Big Caslon, Landour 600) */
   --f-text:'Figtree','Helvetica Neue',Arial,sans-serif;          /* friendly clear sans (Nunito, Montserrat, Calluna Sans) */
@@ -41,8 +41,8 @@
   /* shape: square-cornered, like a printed notice (Bedales 4, Lakeside 4, Sidcot 2, Branksome 0) */
   --r-btn:4px; --r-card:8px; --r-media:6px; --r-tag:2px;
   /* depth: almost none in the refs */
-  --sh-float:0 -6px 24px rgba(42,33,30,.14);  /* sticky phone bar only */
-  --sh-tab:0 6px 18px rgba(42,33,30,.18);     /* the date tab pinned on the hero photo */
+  --sh-float:0 -6px 24px rgba(26,19,21,.14);  /* sticky phone bar only */
+  --sh-tab:0 6px 18px rgba(26,19,21,.18);     /* the date tab pinned on the hero photo */
   --focus:0 0 0 3px var(--c-page),0 0 0 5px var(--c-brand);
   /* controls */
   --btn-h:54px; --btn-h-sm:44px; --btn-px:26px; --field-h:52px; --rule:3px; /* gold rule above timeline steps */
