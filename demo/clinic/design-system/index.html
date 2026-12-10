@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harbour Family Clinic design system</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="tokens.css">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: white; color: #1a1a1a; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 1100px; margin: auto; padding: 32px 24px 56px; overflow-wrap: anywhere; }
+header, section { padding-block: 24px; border-bottom: 1px solid #ddd; }
+h2 { margin: 0 0 16px; }
+p { margin: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 24px; }
+.grid > *, .previews > * { min-width: 0; }
+.swatch { height: 96px; border: 1px solid #ddd; }
+.label { display: block; margin-top: 8px; }
+.value, .note, .contrast { display: block; }
+.note, .contrast, figcaption { color: #555; }
+.contrast { margin-top: 6px; font-size: .85rem; }
+.type-row, .spacing-row { padding-block: 10px; border-bottom: 1px solid #eee; }
+.font-row code { font-family: inherit; }
+.type-sample { margin-top: 6px; }
+.bar { height: 16px; max-width: 100%; background: #1a1a1a; }
+.radius { width: 96px; height: 64px; border: 1px solid #1a1a1a; }
+.shadow { width: 160px; max-width: 100%; height: 96px; background: white; border: 1px solid #eee; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+th, td { padding: 8px; text-align: left; vertical-align: top; border-bottom: 1px solid #ddd; }
+figure { margin: 0; }
+figcaption { margin-top: 8px; }
+.previews { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; }
+.preview { position: relative; overflow: hidden; outline: 1px solid #ddd; }
+.preview-scale { position: absolute; inset: 0; transform-origin: top left; }
+.preview iframe { display: block; border: 0; }
+.phone { width: min(100%, 390px); aspect-ratio: 390 / 844; container-type: inline-size; }
+.phone .preview-scale { transform: scale(tan(atan2(100cqw, 390px))); }
+.desktop { width: min(100%, 720px); aspect-ratio: 1440 / 844; container-type: inline-size; }
+@media (min-width: 1100px) { .desktop { width: 646px; } }
+.desktop .preview-scale { transform: scale(tan(atan2(100cqw, 1440px))); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.chips li { background: #f2f2f2; border: 1px solid #ddd; border-radius: 4px; padding: 2px 8px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<h2>Harbour Family Clinic design system</h2>
+<p>Generated from tokens.css. Every colour, size and space on the site comes from here.</p>
+</header>
+<section>
+<h2>Colours (12)</h2>
+<div class="grid"><div><div class="swatch" style="background: var(--c-page)"></div><code class="label">--c-page</code><code class="value">#F6F3EE</code><span class="note">warm stone ground (refs: Tia, Sollis, Parsley, One Medical)</span><div class="contrast">White 1.11:1<br>--c-ink 14.01:1</div></div>
+<div><div class="swatch" style="background: var(--c-paper)"></div><code class="label">--c-paper</code><code class="value">#FFFFFF</code><span class="note">cards, forms</span><div class="contrast">White 1.00:1<br>--c-ink 15.50:1</div></div>
+<div><div class="swatch" style="background: var(--c-tint)"></div><code class="label">--c-tint</code><code class="value">#EAF2EF</code><span class="note">calm mint band for alternating sections (One Medical, Parsley)</span><div class="contrast">White 1.14:1<br>--c-ink 13.62:1</div></div>
+<div><div class="swatch" style="background: var(--c-brand)"></div><code class="label">--c-brand</code><code class="value">#0F4C47</code><span class="note">deep teal-green: buttons, top bar, final band (One Medical, Parsley)</span><div class="contrast">White 9.79:1<br>--c-ink 1.58:1</div></div>
+<div><div class="swatch" style="background: var(--c-brand-2)"></div><code class="label">--c-brand-2</code><code class="value">#2F6F66</code><span class="note">hover, links on light</span><div class="contrast">White 5.86:1<br>--c-ink 2.65:1</div></div>
+<div><div class="swatch" style="background: var(--c-brand-soft)"></div><code class="label">--c-brand-soft</code><code class="value">#CFE3DD</code><span class="note">text on brand, icon fills</span><div class="contrast">White 1.34:1<br>--c-ink 11.58:1</div></div>
+<div><div class="swatch" style="background: var(--c-ink)"></div><code class="label">--c-ink</code><code class="value">#26241F</code><span class="note">warm near-black body text (Tia, Sollis)</span><div class="contrast">White 15.50:1<br>--c-ink 1.00:1</div></div>
+<div><div class="swatch" style="background: var(--c-muted)"></div><code class="label">--c-muted</code><code class="value">#625E55</code><span class="note">secondary text, captions</span><div class="contrast">White 6.46:1<br>--c-ink 2.40:1</div></div>
+<div><div class="swatch" style="background: var(--c-line)"></div><code class="label">--c-line</code><code class="value">#DDD6CB</code><span class="note">hairlines, card borders</span><div class="contrast">White 1.44:1<br>--c-ink 10.75:1</div></div>
+<div><div class="swatch" style="background: var(--c-accent)"></div><code class="label">--c-accent</code><code class="value">#E9B464</code><span class="note">warm amber, ONE accent: highlight chip, secondary button (One Medical amber)</span><div class="contrast">White 1.88:1<br>--c-ink 8.25:1</div></div>
+<div><div class="swatch" style="background: var(--c-urgent)"></div><code class="label">--c-urgent</code><code class="value">#A63D2A</code><span class="note">emergency line only</span><div class="contrast">White 6.32:1<br>--c-ink 2.45:1</div></div>
+<div><div class="swatch" style="background: var(--c-scrim)"></div><code class="label">--c-scrim</code><code class="value">rgba(38,36,31,.72)</code><div class="contrast">White 6.16:1<br>--c-ink 1.00:1</div></div></div>
+</section>
+<section>
+<h2>Type</h2>
+<div class="type-row font-row" style="font-family: var(--f-display)"><code class="label">--f-display</code><code class="value">&#x27;Newsreader&#x27;,Georgia,&#x27;Times New Roman&#x27;,serif</code><span class="note">light serif headlines (GT Super, Inferi, Teodor)</span><p class="type-sample">The quick brown fox, 0123456789 ₦</p></div>
+<div class="type-row font-row" style="font-family: var(--f-text)"><code class="label">--f-text</code><code class="value">&#x27;Hanken Grotesk&#x27;,&#x27;Helvetica Neue&#x27;,Arial,sans-serif</code><span class="note">clean grotesk body (Ginto, Basis, Euclid)</span><p class="type-sample">The quick brown fox, 0123456789 ₦</p></div>
+<div class="type-row"><code class="label">--t-display</code><code class="value">clamp(40px,5.6vw,68px)</code><p class="type-sample" style="font-size: var(--t-display); line-height: var(--lh-display); font-family: var(--f-display)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-h2</code><code class="value">clamp(32px,3.6vw,46px)</code><p class="type-sample" style="font-size: var(--t-h2); line-height: var(--lh-h2); font-family: var(--f-display)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-h3</code><code class="value">clamp(22px,2vw,28px)</code><p class="type-sample" style="font-size: var(--t-h3); line-height: var(--lh-h3); font-family: var(--f-display)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-lead</code><code class="value">clamp(18px,1.5vw,21px)</code><p class="type-sample" style="font-size: var(--t-lead); line-height: var(--lh-lead); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-body</code><code class="value">17px</code><p class="type-sample" style="font-size: var(--t-body); line-height: var(--lh-body); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-small</code><code class="value">15px</code><p class="type-sample" style="font-size: var(--t-small); line-height: var(--lh-small); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-label</code><code class="value">14px</code><p class="type-sample" style="font-size: var(--t-label); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-btn</code><code class="value">16px</code><p class="type-sample" style="font-size: var(--t-btn); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-brand</code><code class="value">24px</code><p class="type-sample" style="font-size: var(--t-brand); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-tag</code><code class="value">12px</code><p class="type-sample" style="font-size: var(--t-tag); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-glyph</code><code class="value">28px</code><p class="type-sample" style="font-size: var(--t-glyph); font-family: var(--f-text)">Sample heading or text</p></div>
+</section>
+<section>
+<h2>Spacing</h2>
+<div class="spacing"><div class="spacing-row"><div class="bar" style="width: var(--s-1)"></div><code class="label">--s-1</code><code class="value">4px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-2)"></div><code class="label">--s-2</code><code class="value">8px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-3)"></div><code class="label">--s-3</code><code class="value">12px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-4)"></div><code class="label">--s-4</code><code class="value">16px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-5)"></div><code class="label">--s-5</code><code class="value">24px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-6)"></div><code class="label">--s-6</code><code class="value">32px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-7)"></div><code class="label">--s-7</code><code class="value">48px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-8)"></div><code class="label">--s-8</code><code class="value">64px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-9)"></div><code class="label">--s-9</code><code class="value">96px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-10)"></div><code class="label">--s-10</code><code class="value">120px</code></div></div>
+</section>
+<section>
+<h2>Radii</h2>
+<div class="grid"><div class=""><div class="radius" style="border-radius: var(--r-pill)"></div><code class="label">--r-pill</code><code class="value">999px</code></div>
+<div class=""><div class="radius" style="border-radius: var(--r-card)"></div><code class="label">--r-card</code><code class="value">16px</code></div>
+<div class=""><div class="radius" style="border-radius: var(--r-media)"></div><code class="label">--r-media</code><code class="value">24px</code></div>
+<div class=""><div class="radius" style="border-radius: var(--r-input)"></div><code class="label">--r-input</code><code class="value">10px</code></div></div>
+</section>
+<section>
+<h2>Shadows</h2>
+<div class="grid"><div class=""><div class="shadow" style="box-shadow: var(--sh-none)"></div><code class="label">--sh-none</code><code class="value">none</code></div>
+<div class=""><div class="shadow" style="box-shadow: var(--sh-float)"></div><code class="label">--sh-float</code><code class="value">0 8px 24px rgba(38,36,31,.12)</code><span class="note">sticky mobile bar only</span></div></div>
+</section>
+<section>
+<h2>Other tokens</h2>
+<table><thead><tr><th scope="col">Name</th><th scope="col">Value</th><th scope="col">Note</th></tr></thead><tbody><tr><th scope="row"><code>--lh-display</code></th><td><code>1.04</code></td><td>hero only, weight 300</td></tr>
+<tr><th scope="row"><code>--lh-h2</code></th><td><code>1.1</code></td><td>section titles, weight 300</td></tr>
+<tr><th scope="row"><code>--lh-h3</code></th><td><code>1.2</code></td><td>card titles, serif 400</td></tr>
+<tr><th scope="row"><code>--lh-lead</code></th><td><code>1.55</code></td><td>intro paragraphs</td></tr>
+<tr><th scope="row"><code>--lh-body</code></th><td><code>1.65</code></td><td></td></tr>
+<tr><th scope="row"><code>--lh-small</code></th><td><code>1.5</code></td><td></td></tr>
+<tr><th scope="row"><code>--ls-display</code></th><td><code>-.01em</code></td><td>labels, chips, nav: sans 600, sentence case</td></tr>
+<tr><th scope="row"><code>--section</code></th><td><code>clamp(64px,8vw,112px)</code></td><td>vertical section padding</td></tr>
+<tr><th scope="row"><code>--gutter</code></th><td><code>max(20px,5vw)</code></td><td></td></tr>
+<tr><th scope="row"><code>--container</code></th><td><code>1200px</code></td><td></td></tr>
+<tr><th scope="row"><code>--measure</code></th><td><code>62ch</code></td><td></td></tr>
+<tr><th scope="row"><code>--narrow</code></th><td><code>820px</code></td><td></td></tr>
+<tr><th scope="row"><code>--focus</code></th><td><code>0 0 0 3px var(--c-page),0 0 0 5px var(--c-brand)</code></td><td></td></tr>
+<tr><th scope="row"><code>--btn-h</code></th><td><code>52px</code></td><td></td></tr>
+<tr><th scope="row"><code>--btn-h-sm</code></th><td><code>44px</code></td><td></td></tr>
+<tr><th scope="row"><code>--btn-px</code></th><td><code>28px</code></td><td></td></tr>
+<tr><th scope="row"><code>--nav-h</code></th><td><code>72px</code></td><td></td></tr>
+<tr><th scope="row"><code>--icon</code></th><td><code>20px</code></td><td></td></tr>
+<tr><th scope="row"><code>--bar-h</code></th><td><code>72px</code></td><td></td></tr>
+<tr><th scope="row"><code>--bp-phone</code></th><td><code>860px</code></td><td></td></tr>
+<tr><th scope="row"><code>--ease</code></th><td><code>cubic-bezier(.2,.7,.2,1)</code></td><td></td></tr>
+<tr><th scope="row"><code>--dur</code></th><td><code>.35s</code></td><td></td></tr></tbody></table>
+</section>
+<section>
+<h2>Components in use</h2>
+<figure><div class="previews"><div class="preview phone"><div class="preview-scale"><iframe src="../index.html" loading="lazy" title="Phone site preview" width="390" height="844"></iframe></div></div>
+<div class="preview desktop"><div class="preview-scale"><iframe src="../index.html" loading="lazy" title="Desktop site preview" width="1440" height="844"></iframe></div></div></div><figcaption>The live site, built only from this system.</figcaption></figure>
+</section>
+<section>
+<h2>Component classes (33)</h2>
+<ul class="chips"><li><code>.wrap</code></li><li><code>.section</code></li><li><code>.eyebrow</code></li><li><code>.display</code></li><li><code>.h2</code></li><li><code>.h3</code></li><li><code>.lead</code></li><li><code>.muted</code></li><li><code>.small</code></li><li><code>.btn</code></li><li><code>.ctas</code></li><li><code>.infobar</code></li><li><code>.nav</code></li><li><code>.brand</code></li><li><code>.hero</code></li><li><code>.checks</code></li><li><code>.media</code></li><li><code>.emergency</code></li><li><code>.facts</code></li><li><code>.svc</code></li><li><code>.visit</code></li><li><code>.hmo</code></li><li><code>.chips</code></li><li><code>.steps</code></li><li><code>.faq</code></li><li><code>.loc</code></li><li><code>.card</code></li><li><code>.hours</code></li><li><code>.map</code></li><li><code>.band-final</code></li><li><code>.foot</code></li><li><code>.phonebar</code></li><li><code>.reveal</code></li></ul>
+</section>
+</main>
+</body>
+</html>

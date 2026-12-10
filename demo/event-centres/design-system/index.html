@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oakridge Hall design system</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&amp;family=Jost:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="tokens.css">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: white; color: #1a1a1a; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 1100px; margin: auto; padding: 32px 24px 56px; overflow-wrap: anywhere; }
+header, section { padding-block: 24px; border-bottom: 1px solid #ddd; }
+h2 { margin: 0 0 16px; }
+p { margin: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 24px; }
+.grid > *, .previews > * { min-width: 0; }
+.swatch { height: 96px; border: 1px solid #ddd; }
+.label { display: block; margin-top: 8px; }
+.value, .note, .contrast { display: block; }
+.note, .contrast, figcaption { color: #555; }
+.contrast { margin-top: 6px; font-size: .85rem; }
+.type-row, .spacing-row { padding-block: 10px; border-bottom: 1px solid #eee; }
+.font-row code { font-family: inherit; }
+.type-sample { margin-top: 6px; }
+.bar { height: 16px; max-width: 100%; background: #1a1a1a; }
+.radius { width: 96px; height: 64px; border: 1px solid #1a1a1a; }
+.shadow { width: 160px; max-width: 100%; height: 96px; background: white; border: 1px solid #eee; }
+table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+th, td { padding: 8px; text-align: left; vertical-align: top; border-bottom: 1px solid #ddd; }
+figure { margin: 0; }
+figcaption { margin-top: 8px; }
+.previews { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; }
+.preview { position: relative; overflow: hidden; outline: 1px solid #ddd; }
+.preview-scale { position: absolute; inset: 0; transform-origin: top left; }
+.preview iframe { display: block; border: 0; }
+.phone { width: min(100%, 390px); aspect-ratio: 390 / 844; container-type: inline-size; }
+.phone .preview-scale { transform: scale(tan(atan2(100cqw, 390px))); }
+.desktop { width: min(100%, 720px); aspect-ratio: 1440 / 844; container-type: inline-size; }
+@media (min-width: 1100px) { .desktop { width: 646px; } }
+.desktop .preview-scale { transform: scale(tan(atan2(100cqw, 1440px))); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.chips li { background: #f2f2f2; border: 1px solid #ddd; border-radius: 4px; padding: 2px 8px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<h2>Oakridge Hall design system</h2>
+<p>Generated from tokens.css. Every colour, size and space on the site comes from here.</p>
+</header>
+<section>
+<h2>Colours (20)</h2>
+<div class="grid"><div><div class="swatch" style="background: var(--c-page)"></div><code class="label">--c-page</code><code class="value">#FBF8F2</code><span class="note">warm ivory ground (Hedsor #FFFCF9, Elmore #F6F6F6), never pure white pages</span><div class="contrast">White 1.06:1<br>--c-night 17.48:1</div></div>
+<div><div class="swatch" style="background: var(--c-paper)"></div><code class="label">--c-paper</code><code class="value">#FFFFFF</code><span class="note">form fields only</span><div class="contrast">White 1.00:1<br>--c-night 18.52:1</div></div>
+<div><div class="swatch" style="background: var(--c-tint)"></div><code class="label">--c-tint</code><code class="value">#F1EBE0</code><span class="note">parchment band for alternating sections (Hedsor #F3EFEA, Fennes #F2F1ED)</span><div class="contrast">White 1.19:1<br>--c-night 15.61:1</div></div>
+<div><div class="swatch" style="background: var(--c-night)"></div><code class="label">--c-night</code><code class="value">#16130E</code><span class="note">warm near-black: hero, location band, footer (Elmore black, Tobacco Dock #000/#252729)</span><div class="contrast">White 18.52:1<br>--c-night 1.00:1</div></div>
+<div><div class="swatch" style="background: var(--c-night-2)"></div><code class="label">--c-night-2</code><code class="value">#2A251D</code><span class="note">raised panels on night (checker card, sticky bar)</span><div class="contrast">White 15.21:1<br>--c-night 1.22:1</div></div>
+<div><div class="swatch" style="background: var(--c-ink)"></div><code class="label">--c-ink</code><code class="value">#1E1A14</code><span class="note">body text on light</span><div class="contrast">White 17.31:1<br>--c-night 1.07:1</div></div>
+<div><div class="swatch" style="background: var(--c-muted)"></div><code class="label">--c-muted</code><code class="value">#5E564A</code><span class="note">captions, secondary text on light</span><div class="contrast">White 7.23:1<br>--c-night 2.56:1</div></div>
+<div><div class="swatch" style="background: var(--c-line)"></div><code class="label">--c-line</code><code class="value">#DCD3C4</code><span class="note">hairlines on light</span><div class="contrast">White 1.48:1<br>--c-night 12.49:1</div></div>
+<div><div class="swatch" style="background: var(--c-line-strong)"></div><code class="label">--c-line-strong</code><code class="value">#8E8372</code><span class="note">input borders (UI, 3:1)</span><div class="contrast">White 3.72:1<br>--c-night 4.97:1</div></div>
+<div><div class="swatch" style="background: var(--c-line-night)"></div><code class="label">--c-line-night</code><code class="value">#433B2F</code><span class="note">hairlines on night (decorative)</span><div class="contrast">White 11.02:1<br>--c-night 1.68:1</div></div>
+<div><div class="swatch" style="background: var(--c-on-night)"></div><code class="label">--c-on-night</code><code class="value">#F4EEE3</code><span class="note">text on night and rose</span><div class="contrast">White 1.15:1<br>--c-night 16.04:1</div></div>
+<div><div class="swatch" style="background: var(--c-on-night-muted)"></div><code class="label">--c-on-night-muted</code><code class="value">#B9AE9C</code><span class="note">secondary text on night</span><div class="contrast">White 2.19:1<br>--c-night 8.47:1</div></div>
+<div><div class="swatch" style="background: var(--c-brass)"></div><code class="label">--c-brass</code><code class="value">#C99A3E</code><span class="note">THE action colour: primary button only, and numbers on night (Tobacco Dock: one loud action colour; Fennes brass #A7974F)</span><div class="contrast">White 2.57:1<br>--c-night 7.21:1</div></div>
+<div><div class="swatch" style="background: var(--c-brass-hover)"></div><code class="label">--c-brass-hover</code><code class="value">#B3862F</code><div class="contrast">White 3.30:1<br>--c-night 5.62:1</div></div>
+<div><div class="swatch" style="background: var(--c-brass-deep)"></div><code class="label">--c-brass-deep</code><code class="value">#7A5A1E</code><span class="note">labels and links on light (AA 6.0 on page)</span><div class="contrast">White 6.35:1<br>--c-night 2.92:1</div></div>
+<div><div class="swatch" style="background: var(--c-rose)"></div><code class="label">--c-rose</code><code class="value">#7B4A3D</code><span class="note">rosewood price band only (Fennes #936B60, darkened for AA)</span><div class="contrast">White 7.27:1<br>--c-night 2.55:1</div></div>
+<div><div class="swatch" style="background: var(--c-rose-soft)"></div><code class="label">--c-rose-soft</code><code class="value">#EBD9CF</code><span class="note">secondary text on rose</span><div class="contrast">White 1.37:1<br>--c-night 13.55:1</div></div>
+<div><div class="swatch" style="background: var(--c-scrim-solid)"></div><code class="label">--c-scrim-solid</code><code class="value">#16130E</code><span class="note">photo tag background (same as night)</span><div class="contrast">White 18.52:1<br>--c-night 1.00:1</div></div>
+<div><div class="swatch" style="background: var(--c-scrim)"></div><code class="label">--c-scrim</code><code class="value">rgba(22,19,14,.74)</code><div class="contrast">White 7.99:1<br>--c-night 1.00:1</div></div>
+<div><div class="swatch" style="background: var(--c-scrim-hero)"></div><code class="label">--c-scrim-hero</code><code class="value">rgba(22,19,14,.55)</code><div class="contrast">White 4.10:1<br>--c-night 1.00:1</div></div></div>
+</section>
+<section>
+<h2>Type</h2>
+<div class="type-row font-row" style="font-family: var(--f-display)"><code class="label">--f-display</code><code class="value">&#x27;Bodoni Moda&#x27;,Didot,&#x27;Bodoni 72&#x27;,Georgia,serif</code><span class="note">high-contrast serif headlines (Cambon, Plantin, Cormorant, Coansist)</span><p class="type-sample">The quick brown fox, 0123456789 ₦</p></div>
+<div class="type-row font-row" style="font-family: var(--f-text)"><code class="label">--f-text</code><code class="value">&#x27;Jost&#x27;,&#x27;Avenir Next&#x27;,Avenir,&#x27;Gill Sans&#x27;,sans-serif</code><span class="note">geometric humanist sans (Avenir in Hedsor, Gill Sans in The Ned, DM Sans in Elmore)</span><p class="type-sample">The quick brown fox, 0123456789 ₦</p></div>
+<div class="type-row"><code class="label">--t-display</code><code class="value">clamp(38px,5.4vw,72px)</code><p class="type-sample" style="font-size: var(--t-display); line-height: var(--lh-display); font-family: var(--f-display)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-h2</code><code class="value">clamp(30px,3.4vw,48px)</code><p class="type-sample" style="font-size: var(--t-h2); line-height: var(--lh-h2); font-family: var(--f-display)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-h3</code><code class="value">clamp(21px,1.8vw,26px)</code><p class="type-sample" style="font-size: var(--t-h3); line-height: var(--lh-h3); font-family: var(--f-display)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-num</code><code class="value">clamp(30px,3.2vw,44px)</code><p class="type-sample" style="font-size: var(--t-num); line-height: var(--lh-num); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-price</code><code class="value">clamp(34px,4vw,56px)</code><span class="note">price band figure</span><p class="type-sample" style="font-size: var(--t-price); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-lead</code><code class="value">clamp(18px,1.5vw,20px)</code><p class="type-sample" style="font-size: var(--t-lead); line-height: var(--lh-lead); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-body</code><code class="value">17px</code><p class="type-sample" style="font-size: var(--t-body); line-height: var(--lh-body); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-small</code><code class="value">15px</code><p class="type-sample" style="font-size: var(--t-small); line-height: var(--lh-small); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-label</code><code class="value">12px</code><p class="type-sample" style="font-size: var(--t-label); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-btn</code><code class="value">15px</code><p class="type-sample" style="font-size: var(--t-btn); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-brand</code><code class="value">26px</code><p class="type-sample" style="font-size: var(--t-brand); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-tag</code><code class="value">12px</code><p class="type-sample" style="font-size: var(--t-tag); font-family: var(--f-text)">Sample heading or text</p></div>
+<div class="type-row"><code class="label">--t-step</code><code class="value">56px</code><p class="type-sample" style="font-size: var(--t-step); font-family: var(--f-text)">Sample heading or text</p></div>
+</section>
+<section>
+<h2>Spacing</h2>
+<div class="spacing"><div class="spacing-row"><div class="bar" style="width: var(--s-1)"></div><code class="label">--s-1</code><code class="value">4px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-2)"></div><code class="label">--s-2</code><code class="value">8px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-3)"></div><code class="label">--s-3</code><code class="value">12px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-4)"></div><code class="label">--s-4</code><code class="value">16px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-5)"></div><code class="label">--s-5</code><code class="value">24px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-6)"></div><code class="label">--s-6</code><code class="value">32px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-7)"></div><code class="label">--s-7</code><code class="value">48px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-8)"></div><code class="label">--s-8</code><code class="value">64px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-9)"></div><code class="label">--s-9</code><code class="value">96px</code></div>
+<div class="spacing-row"><div class="bar" style="width: var(--s-10)"></div><code class="label">--s-10</code><code class="value">128px</code></div></div>
+</section>
+<section>
+<h2>Radii</h2>
+<div class="grid"><div class=""><div class="radius" style="border-radius: var(--r-0)"></div><code class="label">--r-0</code><code class="value">0</code></div>
+<div class=""><div class="radius" style="border-radius: var(--r-btn)"></div><code class="label">--r-btn</code><code class="value">3px</code></div>
+<div class=""><div class="radius" style="border-radius: var(--r-input)"></div><code class="label">--r-input</code><code class="value">3px</code></div>
+<div class=""><div class="radius" style="border-radius: var(--r-arch)"></div><code class="label">--r-arch</code><code class="value">999px 999px 0 0</code></div>
+<div class=""><div class="radius" style="border-radius: var(--r-round)"></div><code class="label">--r-round</code><code class="value">50%</code></div></div>
+</section>
+<section>
+<h2>Shadows</h2>
+<div class="grid"><div class=""><div class="shadow" style="box-shadow: var(--sh-float)"></div><code class="label">--sh-float</code><code class="value">0 -6px 24px rgba(22,19,14,.18)</code><span class="note">sticky phone bar only</span></div></div>
+</section>
+<section>
+<h2>Other tokens</h2>
+<table><thead><tr><th scope="col">Name</th><th scope="col">Value</th><th scope="col">Note</th></tr></thead><tbody><tr><th scope="row"><code>--lh-display</code></th><td><code>1.06</code></td><td></td></tr>
+<tr><th scope="row"><code>--ls-display</code></th><td><code>-.015em</code></td><td>hero, weight 400, one italic phrase</td></tr>
+<tr><th scope="row"><code>--lh-h2</code></th><td><code>1.1</code></td><td></td></tr>
+<tr><th scope="row"><code>--lh-h3</code></th><td><code>1.2</code></td><td></td></tr>
+<tr><th scope="row"><code>--lh-num</code></th><td><code>1</code></td><td>key numbers and prices, serif</td></tr>
+<tr><th scope="row"><code>--lh-lead</code></th><td><code>1.55</code></td><td></td></tr>
+<tr><th scope="row"><code>--lh-body</code></th><td><code>1.65</code></td><td></td></tr>
+<tr><th scope="row"><code>--lh-small</code></th><td><code>1.5</code></td><td></td></tr>
+<tr><th scope="row"><code>--ls-label</code></th><td><code>.16em</code></td><td>tracked uppercase sans labels (Elmore 12px +1.2px, The Ned 14px +2.1px)</td></tr>
+<tr><th scope="row"><code>--ls-btn</code></th><td><code>.08em</code></td><td>buttons: uppercase, 600, lightly tracked</td></tr>
+<tr><th scope="row"><code>--section</code></th><td><code>clamp(64px,8vw,120px)</code></td><td>Hedsor 127 px, Tobacco Dock 80-180 px</td></tr>
+<tr><th scope="row"><code>--gutter</code></th><td><code>max(20px,4.5vw)</code></td><td></td></tr>
+<tr><th scope="row"><code>--container</code></th><td><code>1240px</code></td><td></td></tr>
+<tr><th scope="row"><code>--measure</code></th><td><code>60ch</code></td><td></td></tr>
+<tr><th scope="row"><code>--narrow</code></th><td><code>760px</code></td><td></td></tr>
+<tr><th scope="row"><code>--focus</code></th><td><code>0 0 0 2px var(--c-page),0 0 0 4px var(--c-brass-deep)</code></td><td></td></tr>
+<tr><th scope="row"><code>--focus-night</code></th><td><code>0 0 0 2px var(--c-night),0 0 0 4px var(--c-brass)</code></td><td></td></tr>
+<tr><th scope="row"><code>--btn-h</code></th><td><code>54px</code></td><td></td></tr>
+<tr><th scope="row"><code>--btn-h-sm</code></th><td><code>44px</code></td><td></td></tr>
+<tr><th scope="row"><code>--btn-px</code></th><td><code>28px</code></td><td></td></tr>
+<tr><th scope="row"><code>--btn-px-sm</code></th><td><code>16px</code></td><td></td></tr>
+<tr><th scope="row"><code>--input-h</code></th><td><code>52px</code></td><td></td></tr>
+<tr><th scope="row"><code>--nav-h</code></th><td><code>76px</code></td><td></td></tr>
+<tr><th scope="row"><code>--nav-h-phone</code></th><td><code>64px</code></td><td></td></tr>
+<tr><th scope="row"><code>--bar-h</code></th><td><code>68px</code></td><td></td></tr>
+<tr><th scope="row"><code>--icon</code></th><td><code>20px</code></td><td></td></tr>
+<tr><th scope="row"><code>--rule</code></th><td><code>40px</code></td><td></td></tr>
+<tr><th scope="row"><code>--arch-w</code></th><td><code>520px</code></td><td></td></tr>
+<tr><th scope="row"><code>--g-row</code></th><td><code>clamp(220px,22vw,320px)</code></td><td></td></tr>
+<tr><th scope="row"><code>--ease</code></th><td><code>cubic-bezier(.2,.7,.2,1)</code></td><td></td></tr>
+<tr><th scope="row"><code>--dur</code></th><td><code>.3s</code></td><td></td></tr></tbody></table>
+</section>
+<section>
+<h2>Components in use</h2>
+<figure><div class="previews"><div class="preview phone"><div class="preview-scale"><iframe src="../index.html" loading="lazy" title="Phone site preview" width="390" height="844"></iframe></div></div>
+<div class="preview desktop"><div class="preview-scale"><iframe src="../index.html" loading="lazy" title="Desktop site preview" width="1440" height="844"></iframe></div></div></div><figcaption>The live site, built only from this system.</figcaption></figure>
+</section>
+<section>
+<h2>Component classes (40)</h2>
+<ul class="chips"><li><code>.wrap</code></li><li><code>.section</code></li><li><code>.night</code></li><li><code>.label</code></li><li><code>.display</code></li><li><code>.h2</code></li><li><code>.h3</code></li><li><code>.lead</code></li><li><code>.muted</code></li><li><code>.small</code></li><li><code>.rule</code></li><li><code>.head</code></li><li><code>.btn</code></li><li><code>.rose</code></li><li><code>.ctas</code></li><li><code>.topbar</code></li><li><code>.nav</code></li><li><code>.brand</code></li><li><code>.hero-in</code></li><li><code>.price-line</code></li><li><code>.arch</code></li><li><code>.tag</code></li><li><code>.numbers</code></li><li><code>.checker</code></li><li><code>.form</code></li><li><code>.field</code></li><li><code>.note</code></li><li><code>.spaces</code></li><li><code>.space</code></li><li><code>.band</code></li><li><code>.incl</code></li><li><code>.steps</code></li><li><code>.gallery</code></li><li><code>.loc</code></li><li><code>.trust</code></li><li><code>.faq</code></li><li><code>.final</code></li><li><code>.footer</code></li><li><code>.bar</code></li><li><code>.js</code></li></ul>
+</section>
+</main>
+</body>
+</html>

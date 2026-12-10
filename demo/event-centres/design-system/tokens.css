@@ -1,0 +1,58 @@
+/* Master design system: Lagos wedding and event hall (Rave demo, 2026-12-10).
+   Distilled from 5 references (Elmore Court, Tobacco Dock, Fennes, Hedsor House, The Ned); see ../05-design-system.md.
+   Every colour, size, space, radius and shadow used on the site must come from here (QA checks it).
+   Contrast of every text/background pair: 05-design-system/contrast.py (all AA). */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@400;500;600&display=swap');
+:root{
+  /* colour: roles, not names */
+  --c-page:#FBF8F2;          /* warm ivory ground (Hedsor #FFFCF9, Elmore #F6F6F6), never pure white pages */
+  --c-paper:#FFFFFF;         /* form fields only */
+  --c-tint:#F1EBE0;          /* parchment band for alternating sections (Hedsor #F3EFEA, Fennes #F2F1ED) */
+  --c-night:#16130E;         /* warm near-black: hero, location band, footer (Elmore black, Tobacco Dock #000/#252729) */
+  --c-night-2:#2A251D;       /* raised panels on night (checker card, sticky bar) */
+  --c-ink:#1E1A14;           /* body text on light */
+  --c-muted:#5E564A;         /* captions, secondary text on light */
+  --c-line:#DCD3C4;          /* hairlines on light */
+  --c-line-strong:#8E8372;   /* input borders (UI, 3:1) */
+  --c-line-night:#433B2F;    /* hairlines on night (decorative) */
+  --c-on-night:#F4EEE3;      /* text on night and rose */
+  --c-on-night-muted:#B9AE9C;/* secondary text on night */
+  --c-brass:#C99A3E;         /* THE action colour: primary button only, and numbers on night (Tobacco Dock: one loud action colour; Fennes brass #A7974F) */
+  --c-brass-hover:#B3862F;
+  --c-brass-deep:#7A5A1E;    /* labels and links on light (AA 6.0 on page) */
+  --c-rose:#7B4A3D;          /* rosewood price band only (Fennes #936B60, darkened for AA) */
+  --c-rose-soft:#EBD9CF;     /* secondary text on rose */
+  --c-scrim-solid:#16130E;   /* photo tag background (same as night) */
+  --c-scrim:rgba(22,19,14,.74);
+  --c-scrim-hero:rgba(22,19,14,.55);
+  /* type */
+  --f-display:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif; /* high-contrast serif headlines (Cambon, Plantin, Cormorant, Coansist) */
+  --f-text:'Jost','Avenir Next',Avenir,'Gill Sans',sans-serif; /* geometric humanist sans (Avenir in Hedsor, Gill Sans in The Ned, DM Sans in Elmore) */
+  --t-display:clamp(38px,5.4vw,72px);  --lh-display:1.06; --ls-display:-.015em; /* hero, weight 400, one italic phrase */
+  --t-h2:clamp(30px,3.4vw,48px);       --lh-h2:1.1;
+  --t-h3:clamp(21px,1.8vw,26px);       --lh-h3:1.2;
+  --t-num:clamp(30px,3.2vw,44px);      --lh-num:1;      /* key numbers and prices, serif */
+  --t-price:clamp(34px,4vw,56px);                       /* price band figure */
+  --t-lead:clamp(18px,1.5vw,20px);     --lh-lead:1.55;
+  --t-body:17px;                        --lh-body:1.65;
+  --t-small:15px;                       --lh-small:1.5;
+  --t-label:12px; --ls-label:.16em;     /* tracked uppercase sans labels (Elmore 12px +1.2px, The Ned 14px +2.1px) */
+  --t-btn:15px;   --ls-btn:.08em;       /* buttons: uppercase, 600, lightly tracked */
+  --t-brand:26px; --t-tag:12px; --t-step:56px;
+  /* space: 4 px base */
+  --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;--s-9:96px;--s-10:128px;
+  --section:clamp(64px,8vw,120px);   /* Hedsor 127 px, Tobacco Dock 80-180 px */
+  --gutter:max(20px,4.5vw);
+  --container:1240px; --measure:60ch; --narrow:760px;
+  /* shape: square, architectural (The Ned 0, Tobacco Dock 5, Fennes 3.75) + one arch (Fennes 66 px curve) */
+  --r-0:0; --r-btn:3px; --r-input:3px; --r-arch:999px 999px 0 0; --r-round:50%;
+  /* depth: references use almost none */
+  --sh-float:0 -6px 24px rgba(22,19,14,.18);   /* sticky phone bar only */
+  --focus:0 0 0 2px var(--c-page),0 0 0 4px var(--c-brass-deep);
+  --focus-night:0 0 0 2px var(--c-night),0 0 0 4px var(--c-brass);
+  /* controls and fixed parts */
+  --btn-h:54px; --btn-h-sm:44px; --btn-px:28px; --btn-px-sm:16px; --input-h:52px;
+  --nav-h:76px; --nav-h-phone:64px; --bar-h:68px; --icon:20px; --rule:40px; --arch-w:520px; --g-row:clamp(220px,22vw,320px);
+  /* motion */
+  --ease:cubic-bezier(.2,.7,.2,1); --dur:.3s;
+}
