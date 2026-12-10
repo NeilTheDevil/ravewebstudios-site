@@ -5,21 +5,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@400;500;600&display=swap');
 :root{
   /* colour: roles, not names */
-  --c-page:#FBF8F2;          /* warm ivory ground (Hedsor #FFFCF9, Elmore #F6F6F6), never pure white pages */
-  --c-paper:#FFFFFF;         /* form fields only */
-  --c-tint:#F1EBE0;          /* parchment band for alternating sections (Hedsor #F3EFEA, Fennes #F2F1ED) */
-  --c-night:#16130E;         /* warm near-black: hero, location band, footer (Elmore black, Tobacco Dock #000/#252729) */
+  --c-page:#16130E; /* night ground of the whole page (recoloured 2026-12-10: fully dark venue look; was ivory #FBF8F2) */
+  --c-paper:#2A251D; /* form fields (dark field, light text) */
+  --c-tint:#211C15; /* second dark tone for alternating sections (was parchment #F1EBE0) */
+  --c-night:#100E0A; /* deepest night: hero, location band, footer */
   --c-night-2:#2A251D;       /* raised panels on night (checker card, sticky bar) */
-  --c-ink:#1E1A14;           /* body text on light */
-  --c-muted:#5E564A;         /* captions, secondary text on light */
-  --c-line:#DCD3C4;          /* hairlines on light */
+  --c-ink:#F4EEE3; /* body and heading text (light ivory on the dark ground) */
+  --c-muted:#B9AE9C; /* captions, secondary text */
+  --c-line:#4A4235; /* hairlines */
   --c-line-strong:#8E8372;   /* input borders (UI, 3:1) */
-  --c-line-night:#433B2F;    /* hairlines on night (decorative) */
+  --c-line-night:#4A4235; /* hairlines on night */
   --c-on-night:#F4EEE3;      /* text on night and rose */
   --c-on-night-muted:#B9AE9C;/* secondary text on night */
   --c-brass:#C99A3E;         /* THE action colour: primary button only, and numbers on night (Tobacco Dock: one loud action colour; Fennes brass #A7974F) */
+  --c-on-brass:#16130E;      /* text on brass buttons */
   --c-brass-hover:#B3862F;
-  --c-brass-deep:#7A5A1E;    /* labels and links on light (AA 6.0 on page) */
+  --c-brass-deep:#C99A3E; /* labels, links, step numerals: brass on night (same value as brass) */
   --c-rose:#7B4A3D;          /* rosewood price band only (Fennes #936B60, darkened for AA) */
   --c-rose-soft:#EBD9CF;     /* secondary text on rose */
   --c-scrim-solid:#16130E;   /* photo tag background (same as night) */
@@ -47,8 +48,8 @@
   /* shape: square, architectural (The Ned 0, Tobacco Dock 5, Fennes 3.75) + one arch (Fennes 66 px curve) */
   --r-0:0; --r-btn:3px; --r-input:3px; --r-arch:999px 999px 0 0; --r-round:50%;
   /* depth: references use almost none */
-  --sh-float:0 -6px 24px rgba(22,19,14,.18);   /* sticky phone bar only */
-  --focus:0 0 0 2px var(--c-page),0 0 0 4px var(--c-brass-deep);
+  --sh-float:0 -6px 24px rgba(0,0,0,.5);   /* sticky phone bar only */
+  --focus:0 0 0 2px var(--c-page),0 0 0 4px var(--c-brass);
   --focus-night:0 0 0 2px var(--c-night),0 0 0 4px var(--c-brass);
   /* controls and fixed parts */
   --btn-h:54px; --btn-h-sm:44px; --btn-px:28px; --btn-px-sm:16px; --input-h:52px;
