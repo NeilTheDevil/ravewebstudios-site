@@ -1,0 +1,53 @@
+/* Master design system: Lagos residential developer (Rave demo, 2026-12-10). "The buyer's file."
+   Distilled from 5 references (The Modern House, Inigo, Berkeley Group, CALA Homes, Ellington Properties);
+   see ../05-design-system.md. Every colour, size, space, radius and shadow on the site must come from here (QA checks it).
+   Contrast numbers: contrast.txt (python3 contrast.py). */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap');
+:root{
+  /* colour: roles */
+  --c-page:#F3EFE8;      /* warm paper ground (Modern House #F5F1ED, Ellington #F2F1ED) */
+  --c-paper:#FFFFFF;     /* forms, table rows */
+  --c-stone:#E6E0D5;     /* alternate band, image wells (Inigo #DFDBDC, Ellington #E7E7E5) */
+  --c-slate:#34444B;     /* brand: hero panel, info bar, primary buttons, final band (Inigo slate #4C5B61, deepened for AA) */
+  --c-slate-2:#4C5D64;   /* hover, links */
+  --c-on-slate:#D7DEE0;  /* secondary text on slate */
+  --c-ink:#1D2124;       /* body text */
+  --c-muted:#5B6267;     /* captions, secondary */
+  --c-line:#CFC8BB;      /* hairlines: the ledger rules */
+  --c-sand:#D9B77E;      /* ONE accent, used as a block (CALA's yellow block, Ellington bronze; matches the Greywood Reel) */
+  --c-sand-soft:#EFE2C8; /* payment-plan band ground */
+  --c-deep:#1A2023;      /* footer (Ellington dark footer) */
+  --c-deep-muted:#A9B1B4;/* text on deep */
+  --c-line-dark:rgba(215,222,224,.28); /* hairlines on slate and deep */
+  --c-scrim:rgba(26,32,35,.74);
+  /* type */
+  --f-display:'Libre Caslon Text',Georgia,'Times New Roman',serif;  /* classic text serif (Caslon at Inigo, serif at Modern House, Teodor at Ellington) */
+  --f-text:'Public Sans','Helvetica Neue',Arial,sans-serif;          /* sober grotesk (Soehne, Source Sans 3, Founders Grotesk, Acumin) */
+  --t-display:clamp(36px,4.6vw,60px); --lh-display:1.1;   /* hero, weight 400 */
+  --t-h2:clamp(30px,3.2vw,44px);      --lh-h2:1.15;       /* section titles (refs 34-45 px) */
+  --t-h3:clamp(20px,1.7vw,24px);      --lh-h3:1.3;        /* row titles, serif */
+  --t-lead:clamp(18px,1.4vw,20px);    --lh-lead:1.55;
+  --t-body:17px;                       --lh-body:1.6;
+  --t-small:15px;                      --lh-small:1.5;
+  --t-label:13px; --ls-label:.12em; --ls-tight:.04em;    /* uppercase letter-spaced labels (Modern House 12px/1.2-1.8px, Inigo 12px/1.5px) */
+  --t-btn:14px;   --ls-btn:.08em;      /* uppercase button labels */
+  --t-num:clamp(40px,4vw,56px);        /* stage numbers */
+  --t-brand:22px; --t-tag:12px; --t-glyph:26px;
+  /* space: 4 px base */
+  --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;--s-9:96px;--s-10:128px;
+  --section:clamp(64px,8vw,112px);
+  --gutter:max(20px,5vw);
+  --container:1240px; --measure:60ch; --narrow:860px;
+  /* shape: square, like a document (Modern House 0, Inigo 0, Berkeley 2-3, CALA 4) */
+  --r-0:0; --r-btn:2px; --r-input:2px;
+  /* depth: none, except fixed contact controls (Ellington rail shadow) */
+  --sh-float:0 6px 20px rgba(26,32,35,.18);
+  --focus:0 0 0 3px var(--c-page),0 0 0 5px var(--c-slate);
+  /* controls */
+  --btn-h:52px; --btn-h-sm:44px; --btn-px:28px;
+  --ledger-key:9em; --ledger-key-sm:7.5em; --stage-col:6em;
+  --t-map:22px; --t-map-sm:32px; /* SVG user units in the 600-wide schematic */
+  --nav-h:76px; --icon:20px; --bar-h:68px; --rail-w:56px; --map-h:320px;
+  /* motion */
+  --ease:cubic-bezier(.2,.7,.2,1); --dur:.3s; --dur-reveal:.6s;
+}

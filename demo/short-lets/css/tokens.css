@@ -1,0 +1,55 @@
+/* Master design system: Lagos short-let (Rave demo, 2026-12-10).
+   Distilled from 5 references (Sonder, Locke, Plum Guide, Wander, Placemakr); see ../05-design-system.md.
+   Every colour, size, space, radius and shadow used on the site must come from here (QA checks it). */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap');
+:root{
+  /* colour: roles, not names */
+  --c-page:#F5F0E6;        /* warm ivory ground (Sonder #F4EFE6, Locke #F4F1E9, Plum #F9F6F2) */
+  --c-paper:#FFFDF8;       /* cards, inputs on light */
+  --c-sand:#ECE4D4;        /* alternate band (Sonder #ECE5D7) */
+  --c-ink:#1C1F1D;         /* near-black text (Locke #121414, Plum #1D1D1D) */
+  --c-muted:#5C574E;       /* secondary text, captions */
+  --c-line:#D8CEBB;        /* hairlines and rules */
+  --c-night:#17231F;       /* evening panel: checker, final band (Locke #121414 / #234943, Sonder navy #14213D) */
+  --c-night-2:#2C3C36;     /* lines and field rules on night */
+  --c-night-ink:#F5F0E6;   /* text on night */
+  --c-night-muted:#B7C0B9; /* labels on night */
+  --c-action:#F2B230;      /* marigold: the ONE action colour (Plum Guide #FDBB30) */
+  --c-action-2:#DE9E1B;    /* action hover */
+  --c-action-ink:#1C1F1D;  /* text on marigold */
+  --c-brass:#87572A;       /* eyebrows, step numerals, small rules (Sonder #B07A4C, Plum #866010) */
+  --c-wa:#17231F;          /* WhatsApp button = night, not WhatsApp green (one palette) */
+  --c-wa-ink:#F5F0E6;
+  --c-scrim-solid:#1C1F1D; /* photo label: base colour for contrast check */
+  --c-scrim:rgba(28,31,29,.78);
+  /* type */
+  --f-display:'Instrument Serif',Georgia,'Times New Roman',serif;  /* narrow high-contrast serif (Prata, Domaine Display Narrow) */
+  --f-text:'Instrument Sans','Helvetica Neue',Arial,sans-serif;    /* grotesk text (Wander Instrument Sans, Halyard, Proxima) */
+  --t-display:clamp(46px,6vw,80px);   --lh-display:1;     --ls-display:-.01em;  /* hero, weight 400 */
+  --t-h2:clamp(36px,4.4vw,58px);      --lh-h2:1.04;
+  --t-h3:clamp(26px,2.2vw,32px);      --lh-h3:1.1;
+  --t-price:clamp(32px,3vw,40px);     --t-total:clamp(40px,4vw,52px);
+  --t-lead:clamp(18px,1.4vw,20px);    --lh-lead:1.5;
+  --t-body:17px;                       --lh-body:1.6;
+  --t-small:15px;                      --lh-small:1.45;
+  --t-label:12px;  --ls-label:.09em;   /* field labels and eyebrows: sans 600 caps (Sonder, Placemakr) */
+  --t-btn:16px;  --t-brand:28px;  --t-tag:12px;  --t-glyph:26px;
+  /* space: 4 px base */
+  --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;--s-9:96px;--s-10:128px;
+  --section:clamp(64px,8vw,112px);
+  --gutter:max(20px,4.5vw);
+  --container:1240px; --measure:60ch; --narrow:840px;
+  /* shape: near-square controls (Locke 2-5, Plum 2), soft media (Sonder/Placemakr 8) */
+  --r-ctl:4px; --r-media:8px; --r-pill:999px;
+  /* depth */
+  --sh-panel:0 24px 48px -24px rgba(23,35,31,.45);  /* night checker panel only */
+  --sh-float:0 -6px 20px rgba(28,31,29,.14);        /* sticky phone bar only */
+  --focus:0 0 0 2px var(--c-page),0 0 0 4px var(--c-action);
+  /* controls */
+  --btn-h:52px; --btn-h-sm:44px; --btn-px:24px; --field-h:48px;
+  /* fixed parts */
+  --nav-h:68px; --bar-h:68px; --icon:18px; --rule:2px; --photo-row:420px; --gal-item:min(82%,460px);
+  /* motion */
+  --u-offset:.2em;
+  --ease:cubic-bezier(.2,.7,.2,1); --dur:.25s;
+}

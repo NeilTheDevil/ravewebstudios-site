@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-NG"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Osa Court, Ikate-Lekki · Short-let apartments, prices on the page</title>
+<meta name="description" content="Short-let apartments in Ikate, Lekki. Studio from ₦65,000 a night. Light 24/7, refundable caution fee. Check your dates and total, then send them on WhatsApp. Demo website: fictional business.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/tokens.css"><link rel="stylesheet" href="css/components.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Osa Court Apartments (demo)","address":{"@type":"PostalAddress","streetAddress":"Plot 00, Example Street, Ikate","addressLocality":"Lekki, Lagos","addressCountry":"NG"},"telephone":"+2348000000000","email":"hello@osacourt.example","priceRange":"₦65,000 - ₦220,000 per night","checkinTime":"14:00","checkoutTime":"12:00"}</script>
+</head><body class="has-bar">
+<div class="strip"><div class="wrap"><span><b>Demo website.</b> Osa Court is a fictional business.</span><span>Light 24/7</span><span>Caution fee refunded within 24 hours</span></div></div>
+<header class="nav"><div class="wrap">
+ <a class="brand" href="#top">Osa Court<small>Ikate, Lekki</small></a>
+ <ul><li><a href="#apartments">Apartments</a></li><li><a href="#included">What's included</a></li><li><a href="#rules">House rules</a></li><li><a href="#location">Location</a></li><li><a href="#faq">Questions</a></li></ul>
+ <a class="btn sm" href="#check">Check dates</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div class="hero-copy">
+  <p class="eyebrow">Short-let apartments · Ikate, Lekki, Lagos</p>
+  <h1 class="display">Your dates, your total, <em>before</em> you message.</h1>
+  <p class="lead">Studio, 2-bedroom or 3-bedroom with a pool. Light 24/7, Wi-Fi and Netflix, a gated compound in Ikate.</p>
+ </div>
+ <form class="panel" id="check" aria-labelledby="check-t" novalidate>
+  <h2 class="h3" id="check-t">Check your dates</h2>
+  <div class="fields">
+   <label class="field full"><span class="label">Apartment</span>
+    <select id="unit">
+     <option value="studio" data-price="65000" data-cap="2" data-name="Studio">Studio · 2 guests · ₦65,000</option>
+     <option value="2bed" data-price="140000" data-cap="4" data-name="2-bedroom" selected>2-bedroom · 4 guests · ₦140,000</option>
+     <option value="3bed" data-price="220000" data-cap="6" data-name="3-bedroom with pool">3-bedroom with pool · 6 guests · ₦220,000</option>
+    </select></label>
+   <label class="field"><span class="label">Check-in</span><input type="date" id="checkin" required></label>
+   <label class="field"><span class="label">Nights</span><input type="number" id="nights" min="1" max="60" value="2" inputmode="numeric"></label>
+   <label class="field"><span class="label">Guests</span><input type="number" id="guests" min="1" max="6" value="2" inputmode="numeric"></label>
+  </div>
+  <div class="sum" aria-live="polite">
+   <div class="line"><span>Check-out</span><span id="checkout">Pick a date</span></div>
+   <div class="line"><span id="calc">2 nights</span><span id="rate">₦140,000 a night</span></div>
+   <div class="total"><span class="label">Total</span><b id="total">₦280,000</b></div>
+   <p class="caution">+ ₦50,000 caution fee, refunded within 24 hours of check-out.</p>
+   <p class="warn" id="warn" hidden></p>
+  </div>
+  <a class="btn block" id="send" href="https://wa.me/2348000000000">Send these dates on WhatsApp</a>
+  <p class="fine">WhatsApp opens with your details typed in. Nothing is sent until you press send.</p>
+ </form>
+ <div class="hero-photo">
+  <figure class="photo"><img src="img/sl-1-living-800.webp" srcset="img/sl-1-living-800.webp 800w, img/sl-1-living-1600.webp 1600w" sizes="(max-width:860px) 100vw, 55vw" alt="The 2-bedroom living room in the evening, lamps on" width="800" height="533" fetchpriority="high"><span class="tag">Demo photo, AI-generated</span></figure>
+  <div class="facts">
+   <div><span class="label">Check-in</span><b>2pm</b></div><div><span class="label">Check-out</span><b>12 noon</b></div>
+   <div><span class="label">Light</span><b>24/7</b></div><div><span class="label">Caution fee</span><b>₦50,000</b></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="section sand" id="apartments"><div class="wrap reveal">
+ <p class="eyebrow">Apartments and prices</p>
+ <h2 class="h2">Three apartments. Prices on the page.</h2>
+ <div class="units">
+  <article class="unit">
+   <figure class="photo"><img src="img/sl-2-studio-800.webp" srcset="img/sl-2-studio-800.webp 800w, img/sl-2-studio-1600.webp 1600w" sizes="(max-width:860px) 100vw, 45vw" alt="The studio with a queen bed, kitchenette and work desk" width="800" height="533" loading="lazy" decoding="async"><span class="pill">Up to 2 guests</span><span class="tag">Demo photo, AI-generated</span></figure>
+   <div><h3 class="h3">Studio</h3>
+    <p class="price"><span class="muted">from</span> <b>₦65,000</b> <span class="muted">a night</span></p>
+    <p class="stay">2 nights from ₦130,000</p>
+    <ul class="ticks"><li>Queen bed</li><li>Kitchenette</li><li>Work desk</li></ul>
+    <a class="btn line" href="#check" data-unit="studio">Check dates for this one</a></div>
+  </article>
+  <article class="unit">
+   <figure class="photo"><img src="img/sl-3-bedroom-800.webp" srcset="img/sl-3-bedroom-800.webp 800w, img/sl-3-bedroom-1600.webp 1600w" sizes="(max-width:860px) 100vw, 45vw" alt="A 2-bedroom bedroom with white linen and a wall AC" width="800" height="533" loading="lazy" decoding="async"><span class="pill">Up to 4 guests</span><span class="tag">Demo photo, AI-generated</span></figure>
+   <div><h3 class="h3">2-bedroom</h3>
+    <p class="price"><span class="muted">from</span> <b>₦140,000</b> <span class="muted">a night</span></p>
+    <p class="stay">2 nights from ₦280,000</p>
+    <ul class="ticks"><li>2 en-suite rooms</li><li>Full kitchen</li><li>Balcony</li></ul>
+    <a class="btn line" href="#check" data-unit="2bed">Check dates for this one</a></div>
+  </article>
+  <article class="unit">
+   <figure class="photo"><img src="img/sl-4-pool-800.webp" srcset="img/sl-4-pool-800.webp 800w, img/sl-4-pool-1600.webp 1600w" sizes="(max-width:860px) 100vw, 45vw" alt="The shared pool with loungers in front of the apartment block" width="800" height="533" loading="lazy" decoding="async"><span class="pill">Up to 6 guests</span><span class="tag">Demo photo, AI-generated</span></figure>
+   <div><h3 class="h3">3-bedroom with pool</h3>
+    <p class="price"><span class="muted">from</span> <b>₦220,000</b> <span class="muted">a night</span></p>
+    <p class="stay">2 nights from ₦440,000</p>
+    <ul class="ticks"><li>Pool access</li><li>Big living room</li><li>Small gatherings by arrangement</li></ul>
+    <a class="btn line" href="#check" data-unit="3bed">Check dates for this one</a></div>
+  </article>
+ </div>
+ <p class="note">Minimum stay 1 night, 2 nights on Friday and Saturday. Caution fee ₦50,000 on every booking, back in your account within 24 hours of check-out if nothing is damaged.</p>
+</div></section>
+
+<section class="section" id="included"><div class="wrap reveal">
+ <p class="eyebrow">What's included</p>
+ <h2 class="h2">Every apartment has</h2>
+ <ul class="incl">
+  <li><b>Light 24/7</b><span>Inverter plus generator. The light stays on all night.</span></li>
+  <li><b>Fast Wi-Fi and Netflix</b><span>In every apartment.</span></li>
+  <li><b>AC in every room</b><span>Bedrooms and living rooms.</span></li>
+  <li><b>24-hour security</b><span>A gated compound.</span></li>
+  <li><b>Parking for 6 cars</b><span>Inside the gate.</span></li>
+  <li><b>Shared pool and gym</b><span>Open to every guest.</span></li>
+ </ul>
+</div></section>
+
+<section class="section sand" id="photos"><div class="wrap reveal">
+ <div class="gal-head"><div><p class="eyebrow">Look around</p><h2 class="h2">See it before you come.</h2></div>
+  <div class="gal-btns"><button type="button" id="prev" aria-label="Previous photo">&#8249;</button><button type="button" id="next" aria-label="Next photo">&#8250;</button></div></div>
+ <div class="gal" id="gal" tabindex="0" aria-label="Apartment photos">
+  <figure><img src="img/sl-1-living-800.webp" srcset="img/sl-1-living-800.webp 800w, img/sl-1-living-1600.webp 1600w" sizes="(max-width:860px) 82vw, 460px" alt="2-bedroom living room" width="800" height="533" loading="lazy" decoding="async"><figcaption>2-bedroom living room</figcaption></figure>
+  <figure><img src="img/sl-3-bedroom-800.webp" srcset="img/sl-3-bedroom-800.webp 800w, img/sl-3-bedroom-1600.webp 1600w" sizes="(max-width:860px) 82vw, 460px" alt="Bedroom" width="800" height="533" loading="lazy" decoding="async"><figcaption>Bedroom</figcaption></figure>
+  <figure><img src="img/sl-2-studio-800.webp" srcset="img/sl-2-studio-800.webp 800w, img/sl-2-studio-1600.webp 1600w" sizes="(max-width:860px) 82vw, 460px" alt="Studio" width="800" height="533" loading="lazy" decoding="async"><figcaption>Studio</figcaption></figure>
+  <figure><img src="img/sl-4-pool-800.webp" srcset="img/sl-4-pool-800.webp 800w, img/sl-4-pool-1600.webp 1600w" sizes="(max-width:860px) 82vw, 460px" alt="Shared pool" width="800" height="533" loading="lazy" decoding="async"><figcaption>Shared pool</figcaption></figure>
+  <figure><img src="img/sl-5-balcony-800.webp" srcset="img/sl-5-balcony-800.webp 533w, img/sl-5-balcony-1600.webp 1066w" sizes="(max-width:860px) 82vw, 460px" alt="Balcony at night" width="533" height="800" loading="lazy" decoding="async"><figcaption>Balcony at night</figcaption></figure>
+  <figure><img src="img/sl-6-entrance-800.webp" srcset="img/sl-6-entrance-800.webp 800w, img/sl-6-entrance-1600.webp 1600w" sizes="(max-width:860px) 82vw, 460px" alt="Gated entrance and parking" width="800" height="533" loading="lazy" decoding="async"><figcaption>Gated entrance and parking</figcaption></figure>
+ </div>
+ <p class="small muted">Demo photos, AI-generated. Your real photos go here.</p>
+</div></section>
+
+<section class="section" id="how"><div class="wrap reveal">
+ <p class="eyebrow">How booking works</p>
+ <h2 class="h2">Three steps, all on WhatsApp.</h2>
+ <ol class="steps">
+  <li><h3 class="h3">Send your dates</h3><p>Use the checker and send it on WhatsApp. We reply with what is free.</p></li>
+  <li><h3 class="h3">Pay to confirm</h3><p>We send the account details. Your dates are held when payment lands.</p></li>
+  <li><h3 class="h3">Check in from 2pm</h3><p>Bring a valid ID for every adult. Check out by 12 noon.</p></li>
+ </ol>
+</div></section>
+
+<section class="section sand" id="rules"><div class="wrap two reveal">
+ <div>
+  <p class="eyebrow">House rules</p>
+  <h2 class="h2">House rules, plainly.</h2>
+  <ul class="ruled">
+   <li>Valid ID for every adult guest.</li>
+   <li>No parties in the studio or 2-bedroom.</li>
+   <li>Small gatherings in the 3-bedroom only, by arrangement, at a party rate (ask us).</li>
+   <li>No smoking indoors.</li>
+   <li>Caution fee ₦50,000, back within 24 hours of check-out if nothing is damaged.</li>
+  </ul>
+ </div>
+ <div class="card" id="location">
+  <p class="eyebrow">Where we are</p>
+  <h2 class="h3">Ikate, Lekki, Lagos</h2>
+  <dl>
+   <dt>Address</dt><dd>Plot 00, Example Street, Ikate, Lekki</dd>
+   <dt>From the airport</dt><dd>Traffic changes by the hour, so ask us on WhatsApp for the best route when you land.</dd>
+   <dt>Phone and WhatsApp</dt><dd><a href="tel:+2348000000000">0800 000 0000</a></dd>
+  </dl>
+  <div class="ctas"><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Ikate+Lekki+Lagos">Open in Google Maps</a><a class="btn night" href="https://wa.me/2348000000000?text=Hello%20Osa%20Court%2C%20what%20is%20the%20best%20route%20from%20the%20airport%3F">WhatsApp us</a></div>
+ </div>
+</div></section>
+
+<section class="section" id="faq"><div class="wrap reveal">
+ <p class="eyebrow">Questions</p>
+ <h2 class="h2">What guests ask us first.</h2>
+ <div class="faq">
+  <details><summary>Is it free on my dates?</summary><p>Put your dates in the checker and send them on WhatsApp. We reply with what is free.</p></details>
+  <details><summary>How much is it?</summary><p>Studio from ₦65,000, 2-bedroom from ₦140,000, 3-bedroom from ₦220,000 a night. The checker shows the total for your nights.</p></details>
+  <details><summary>How much is the caution fee, and when do I get it back?</summary><p>₦50,000. It is back in your account within 24 hours of check-out if nothing is damaged.</p></details>
+  <details><summary>Is there light all night?</summary><p>Yes. Inverter plus generator, light 24/7.</p></details>
+  <details><summary>Is there Wi-Fi and Netflix?</summary><p>Yes, in every apartment.</p></details>
+  <details><summary>Can we have a small party?</summary><p>Small gatherings in the 3-bedroom only, by arrangement, at a party rate. No parties in the studio or 2-bedroom.</p></details>
+  <details><summary><span>What time is <span class="nowrap">check-in</span> and <span class="nowrap">check-out?</span></span></summary><p>Check in from 2pm, check out by 12 noon. Bring a valid ID for every adult.</p></details>
+  <details><summary>Where exactly is it, and how far from the airport?</summary><p>Plot 00, Example Street, Ikate, Lekki. Traffic changes by the hour, so ask us for the best route.</p></details>
+  <details><summary>Is there parking and security?</summary><p>Parking for 6 cars inside the gate, and 24-hour security.</p></details>
+  <details><summary>Is there a minimum stay?</summary><p>1 night. Friday and Saturday check-ins need 2 nights.</p></details>
+ </div>
+</div></section>
+
+<section class="section band-final"><div class="wrap">
+ <h2 class="h2">Got your dates?</h2>
+ <div class="ctas"><a class="btn" href="#check">Check dates</a><a class="btn line" href="https://wa.me/2348000000000?text=Hello%20Osa%20Court%2C%20I%20want%20to%20check%20dates.">WhatsApp us</a></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+ <div><p><b>Osa Court Apartments</b></p><p>Plot 00, Example Street, Ikate, Lekki, Lagos</p><p>Demo website. Osa Court is a fictional business. Photos are AI-generated.</p></div>
+ <div><p><a href="tel:+2348000000000">0800 000 0000</a></p><p><a href="mailto:hello@osacourt.example">hello@osacourt.example</a></p></div>
+ <div><p>RC 0000000</p><p>Check-in 2pm · Check-out 12 noon</p></div>
+</div></footer>
+<nav class="phonebar" aria-label="Quick actions"><a class="btn" href="#check">Check dates</a><a class="btn line" href="tel:+2348000000000">Call</a><a class="btn night" href="https://wa.me/2348000000000?text=Hello%20Osa%20Court%2C%20I%20want%20to%20check%20dates.">WhatsApp</a></nav>
+<script src="js/checker.js"></script>
+</body></html>
