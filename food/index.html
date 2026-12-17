@@ -31,7 +31,7 @@ section{padding-block:52px;border-top:1px solid var(--hair)}
 .shows{list-style:none;padding:0;margin:0;counter-reset:s}
 .shows li{counter-increment:s;padding:14px 0 14px 56px;position:relative;border-bottom:1px solid var(--hair)}
 .shows li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:12px;font:500 15px 'Chivo Mono',monospace;color:var(--mid)}
-.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;align-items:center}
 .gal>*{flex:0 0 auto;scroll-snap-align:start}
 .gal .phone{width:220px;border-width:6px;border-radius:28px}
 .gal img.photo{width:min(420px,80vw);height:auto}
@@ -43,7 +43,7 @@ section{padding-block:52px;border-top:1px solid var(--hair)}
 .final h2{color:#fff}.final .btn{background:#fff;color:var(--primary);border-color:#fff}.final .btn.alt{background:transparent;color:#fff}
 .final p{max-width:46ch}
 footer{padding-block:28px;font-size:14px;color:var(--muted)}
-@media (max-width:760px){.hero{grid-template-columns:1fr;gap:28px;padding-block:24px 40px}.sub{max-width:none}}
+@media (max-width:760px){.gal{flex-direction:column;overflow:visible;scroll-snap-type:none;gap:18px}.gal .phone{width:min(260px,72vw)}.gal img.photo{width:100%}.hero{grid-template-columns:1fr;gap:28px;padding-block:24px 40px}.sub{max-width:none}}
 </style></head><body data-sector="food">
 <header class="top"><div class="w"><a class="logo" href="../">RAVE</a><span class="lab">Web Studios</span><a class="btn" href="https://cal.com/neil-uko/15min">Book a call</a></div></header>
 <main>
